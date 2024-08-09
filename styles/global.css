@@ -1,7 +1,7 @@
 * {
 margin: 0;
 padding: 0;
- box-sizing: border-box;
+box-sizing: border-box;
 }
 
 :root {
@@ -12,9 +12,38 @@ padding: 0;
   --background-color: #FFFFFF;
   --text-color-primary:#313131;
   --text-color-secondary: #6c6c6c;
+
+  --font-family: "Poppins", sans-serif;
+  --text-lg: bold 32px/125% var(--font-family);
+  --text: 16px/150% var(--font-family);
+  --text-md: 14px/175% var(--font-family);
+  --text-sm: 12px/175% var(--font-family);
+  
+
 }
 
 body {
+  font: var(--text-lg);
   color: var(--text-color-secondary);
   background-color: var(--background-color);
 }
+/* Amante de viagens, cultura e gastronomia. 🌍✈️ Aqui compartilho as histórias registradas em cada clique, explorando cantinhos fascinantes do nosso planeta a partir da movimentada cidade de São Paulo. 🏙️📸 */
+
+width: 384px;
+height: 120px;
+
+font-family: 'Poppins';
+font-size: 16px;
+line-height: 150%;
+/* or 24px */
+display: flex;
+align-items: center;
+
+color: #6C6C6C;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
